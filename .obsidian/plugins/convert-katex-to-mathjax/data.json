@@ -1,0 +1,8 @@
+{
+  "enableDefaultPasteConversion": true,
+  "wrapMatrixEnvsInDisplayMath": false,
+  "plainParensAsDelimiters": false,
+  "plainBracketsAsDelimiters": false,
+  "convertBareInlineLatex": false,
+  "wrapBareMathSingleLines": false
+}

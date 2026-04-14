@@ -1,0 +1,6 @@
+body {
+    --background-primary: #F9F6F0;
+    --background-primary-alt: #F9F6F0; /* 可能也需要修改这个，以确保所有背景都是同一颜色 */
+    --background-secondary: #F9F6F0;
+    --background-secondary-alt: #F9F6F0;
+  }

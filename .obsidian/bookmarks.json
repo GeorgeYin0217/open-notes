@@ -1,0 +1,237 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1772948639409,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "代数学基础"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1773118462159,
+              "path": "分析学基础/分析学的概念层级.md",
+              "subpath": "#^-"
+            },
+            {
+              "type": "group",
+              "ctime": 1775103985695,
+              "items": [],
+              "title": "实分析"
+            },
+            {
+              "type": "group",
+              "ctime": 1775103985695,
+              "items": [],
+              "title": "复分析"
+            },
+            {
+              "type": "group",
+              "ctime": 1775103985695,
+              "items": [
+                {
+                  "type": "group",
+                  "ctime": 1775103985695,
+                  "items": [],
+                  "title": "分析力学"
+                }
+              ],
+              "title": "泛函分析"
+            },
+            {
+              "type": "group",
+              "ctime": 1775103985695,
+              "items": [],
+              "title": "分析力学"
+            }
+          ],
+          "title": "分析学基础"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "几何学基础"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "概率论和测度论"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "物理问题的数学方法"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [
+            {
+              "type": "group",
+              "ctime": 1774968032219,
+              "items": [],
+              "title": "通用系统辨识(GSI)"
+            },
+            {
+              "type": "group",
+              "ctime": 1774968032219,
+              "items": [],
+              "title": "Koopman Theory"
+            },
+            {
+              "type": "group",
+              "ctime": 1774968032219,
+              "items": [],
+              "title": "Koopman Learning"
+            },
+            {
+              "type": "group",
+              "ctime": 1772948639410,
+              "items": [
+                {
+                  "type": "file",
+                  "ctime": 1775009734850,
+                  "path": "系统辨识和模型学习/Koopman Space/Part 0 表示-谱解释-统计投影-代数结构.md",
+                  "subpath": "#^-"
+                },
+                {
+                  "type": "group",
+                  "ctime": 1775009734850,
+                  "items": [],
+                  "title": "Part Ⅰ 不变子空间"
+                },
+                {
+                  "type": "group",
+                  "ctime": 1775009734850,
+                  "items": [],
+                  "title": "Part Ⅱ 谱型问题"
+                },
+                {
+                  "type": "group",
+                  "ctime": 1775009734850,
+                  "items": [],
+                  "title": "Part Ⅲ 投影问题"
+                },
+                {
+                  "type": "group",
+                  "ctime": 1775009734850,
+                  "items": [],
+                  "title": "Part Ⅳ Koopman 代数"
+                },
+                {
+                  "type": "group",
+                  "ctime": 1775009734850,
+                  "items": [],
+                  "title": "Part Y 动力学智能"
+                }
+              ],
+              "title": "\\\\Koopman Space"
+            }
+          ],
+          "title": "系统辨识和模型学习"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "神经网络与深度学习"
+        },
+        {
+          "type": "group",
+          "ctime": 1776133463211,
+          "items": [],
+          "title": "Modern Coding"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "降维与子空间动力学"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "控制理论"
+        },
+        {
+          "type": "group",
+          "ctime": 1775103172604,
+          "items": [],
+          "title": "常微动力系统"
+        },
+        {
+          "type": "group",
+          "ctime": 1775103172604,
+          "items": [],
+          "title": "场论与偏微分方程"
+        },
+        {
+          "type": "group",
+          "ctime": 1775103172604,
+          "items": [],
+          "title": "数据科学与推断统计"
+        },
+        {
+          "type": "group",
+          "ctime": 1775103172604,
+          "items": [],
+          "title": "随机微分方程"
+        },
+        {
+          "type": "group",
+          "ctime": 1775103172604,
+          "items": [],
+          "title": "统计学习与预测统计"
+        },
+        {
+          "type": "group",
+          "ctime": 1775103172604,
+          "items": [],
+          "title": "张量网络"
+        },
+        {
+          "type": "group",
+          "ctime": 1775453632330,
+          "items": [],
+          "title": "草稿本"
+        },
+        {
+          "type": "group",
+          "ctime": 1772948639410,
+          "items": [],
+          "title": "附件"
+        },
+        {
+          "type": "file",
+          "ctime": 1775103978830,
+          "path": "Template.md",
+          "subpath": "#^-"
+        }
+      ],
+      "title": "sortspec"
+    },
+    {
+      "type": "file",
+      "ctime": 1772948639410,
+      "path": "草稿本/草稿1.md",
+      "subpath": "#^-"
+    },
+    {
+      "type": "file",
+      "ctime": 1772948639410,
+      "path": "Template.md",
+      "subpath": "#^-"
+    }
+  ]
+}

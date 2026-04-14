@@ -1,0 +1,5 @@
+translation_local/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/

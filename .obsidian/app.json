@@ -1,0 +1,18 @@
+{
+  "promptDelete": false,
+  "foldIndent": true,
+  "showLineNumber": true,
+  "showIndentGuide": false,
+  "smartIndentList": true,
+  "attachmentFolderPath": "附件",
+  "alwaysUpdateLinks": true,
+  "propertiesInDocument": "hidden",
+  "newFileLocation": "current",
+  "trashOption": "local",
+  "pdfExportSettings": {
+    "pageSize": "A4",
+    "landscape": true,
+    "margin": "0",
+    "downscalePercent": 100
+  }
+}

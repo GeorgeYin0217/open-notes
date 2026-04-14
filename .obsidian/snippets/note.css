@@ -1,0 +1,202 @@
+/* ==========================================================
+   Obsidian 自定义笔记格式 CSS (最终典藏版)
+   全局蓝色字体、自定义多级标题符号、Callout专属重置、暖色系背景
+   表格：黑色边界线、黑色字体、稍微加粗
+   ========================================================== */
+
+/* ----------------------------------------------------------
+   1. 全局基础排版设置（仅限笔记区域）
+   ---------------------------------------------------------- */
+.workspace-leaf-content[data-type="markdown"] {
+    /* 全局正文颜色（蓝色） */
+    --text-normal: #2E75B5;
+    --text-muted: #2E75B5;
+    --text-faint: #2E75B5;
+    
+    /* 所有级别标题文本颜色 */
+    --h1-color: #2E75B5;
+    --h2-color: #2E75B5;
+    --h3-color: #2E75B5;
+    --h4-color: #2E75B5;
+    --h5-color: #2E75B5;
+    --h6-color: #2E75B5;
+
+    /* 标题默认不加粗 */
+    --h1-weight: normal;
+    --h2-weight: normal;
+    --h3-weight: normal;
+    --h4-weight: normal;
+    --h5-weight: normal;
+    --h6-weight: normal;
+
+    /* 标题字号 */
+    --h1-size: 1.25em; 
+    --h2-size: 1em;
+    --h3-size: 1em;
+    --h4-size: 1em;
+    --h5-size: 1em;
+    --h6-size: 1em;
+
+    /* === 表格核心变量修改 === */
+    --table-border-color: #000000; 
+    --table-border-width: 2px;     
+}
+
+/* 确保基础行文本优先应用颜色 */
+.markdown-rendered,
+.markdown-source-view .cm-line {
+    color: var(--text-normal);
+}
+
+/* 允许手动使用 **加粗** 生效 */
+strong, .cm-strong {
+    font-weight: bold !important;
+}
+
+/* ----------------------------------------------------------
+   2. 标题前缀符号设置（阅读模式）
+   ---------------------------------------------------------- */
+.markdown-rendered h1::before { content: "★ "; color: #ED7D31; font-weight: normal; }
+.markdown-rendered h2::before { content: "▶ "; color: #2E75B5; font-weight: normal; }
+.markdown-rendered h3::before { content: "○ "; color: #2E75B5; font-weight: normal; }
+.markdown-rendered h4::before { content: "▪ "; color: #2E75B5; font-weight: normal; }
+.markdown-rendered h5::before { content: "▫ "; color: #2E75B5; font-weight: normal; }
+.markdown-rendered h6::before { content: "◇ "; color: #2E75B5; font-weight: normal; }
+
+/* ----------------------------------------------------------
+   3. 标题前缀符号设置（实时预览模式）
+   ---------------------------------------------------------- */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-1:not(.cm-quote)::before { content: "★ "; color: #ED7D31; font-weight: normal; }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-2:not(.cm-quote)::before { content: "▶ "; color: #2E75B5; font-weight: normal; }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-3:not(.cm-quote)::before { content: "○ "; color: #2E75B5; font-weight: normal; }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-4:not(.cm-quote)::before { content: "▪ "; color: #2E75B5; font-weight: normal; }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-5:not(.cm-quote)::before { content: "▫ "; color: #2E75B5; font-weight: normal; }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-6:not(.cm-quote)::before { content: "◇ "; color: #2E75B5; font-weight: normal; }
+
+/* ----------------------------------------------------------
+   4. Callout 专属格式（黑色字体、暖色背景、统一标题格式）
+   ---------------------------------------------------------- */
+.callout-title {
+    display: none !important;
+}
+
+.callout {
+    padding: 12px 16px !important;
+    background-color: #e9eff1 !important; 
+    border-radius: 8px !important;
+}
+
+.callout,
+.markdown-source-view.mod-cm6 .cm-line.cm-quote {
+    font-size: 0.9em;
+    --text-normal: #000000;
+    --text-muted: #000000;
+    
+    /* 颜色全部统一为黑 */
+    --h1-color: #000000;
+    --h2-color: #000000;
+    --h3-color: #000000;
+    --h4-color: #000000;
+    --h5-color: #000000;
+    --h6-color: #000000;
+
+    /* === 新增：强制还原所有级别标题为粗体 === */
+    --h1-weight: bold;
+    --h2-weight: bold;
+    --h3-weight: bold;
+    --h4-weight: bold;
+    --h5-weight: bold;
+    --h6-weight: bold;
+
+    /* === 新增：强制所有级别标题为相同大小 === */
+    --h1-size: 1em;
+    --h2-size: 1em;
+    --h3-size: 1em;
+    --h4-size: 1em;
+    --h5-size: 1em;
+    --h6-size: 1em;
+
+    color: #000000 !important; /* 强制 Callout 内文字为黑 */
+}
+
+/* 新增：进一步提高优先级，确保在阅读和实时预览模式下粗体和同等字号绝对生效 */
+.markdown-rendered .callout h1,
+.markdown-rendered .callout h2,
+.markdown-rendered .callout h3,
+.markdown-rendered .callout h4,
+.markdown-rendered .callout h5,
+.markdown-rendered .callout h6,
+.markdown-source-view.mod-cm6 .cm-line.cm-quote.HyperMD-header {
+    font-weight: bold !important;
+    font-size: 1em !important; 
+}
+
+.markdown-rendered .callout h1::before,
+.markdown-rendered .callout h2::before,
+.markdown-rendered .callout h3::before,
+.markdown-rendered .callout h4::before,
+.markdown-rendered .callout h5::before,
+.markdown-rendered .callout h6::before {
+    content: none !important;
+}
+
+/* ----------------------------------------------------------
+   5. 表格样式自定义（黑色边界线 + 黑色字体）
+   ---------------------------------------------------------- */
+
+/* 1. 强制表格边框为黑色且加粗
+   2. 强制表格内所有文字（含表头、内容、链接等）为黑色 */
+.markdown-rendered table,
+.markdown-rendered th,
+.markdown-rendered td,
+.cm-table-widget-container table,
+.cm-table-widget-container th,
+.cm-table-widget-container td {
+    /* 边框样式 */
+    border-color: #000000 !important;
+    border-width: 1.5px !important;
+    border-style: solid !important;
+    
+    /* 文字颜色样式 */
+    color: #000000 !important; 
+}
+
+/* 针对实时预览模式下表格单元格内部元素的文字颜色校正 */
+.cm-table-widget-container .cm-content {
+    color: #000000 !important;
+}
+
+/* 确保表格内的链接也显示为黑色（可选，如果需要链接保持蓝色则删除下面这段） */
+/*
+.markdown-rendered td a, 
+.cm-table-widget-container a {
+    color: #000000 !important;
+}
+*/
+
+/* ==========================================================
+   6. 解决 * 号被强制转义为斜体的问题 (非破坏性视觉补丁)
+   ========================================================== */
+
+/* 1. 全局取消斜体的倾斜效果 */
+.markdown-rendered em,
+.markdown-source-view.mod-cm6 .cm-em {
+    font-style: normal !important;
+}
+
+/* 2. 实时预览模式：强制显示原本会被隐藏的 * 号，并恢复为普通正文颜色 */
+.markdown-source-view.mod-cm6 .cm-formatting-em {
+    display: inline !important; 
+    opacity: 1 !important;
+    width: auto !important;
+    letter-spacing: normal !important;
+    color: inherit !important; 
+}
+
+/* 3. 阅读模式：在原本的斜体文字前后，利用 CSS 伪元素自动补回 * 号 */
+.markdown-rendered em::before,
+.markdown-rendered em::after {
+    content: "*";
+    color: inherit;
+}
+

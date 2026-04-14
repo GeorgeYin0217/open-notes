@@ -1,0 +1,10 @@
+{
+  "findText": "(?<!\\$)\\$\\s*S\\s*\\$(?!\\$)",
+  "replaceText": "$\\mathcal{X}$",
+  "useRegEx": true,
+  "selOnly": false,
+  "caseInsensitive": false,
+  "processLineBreak": false,
+  "processTab": false,
+  "prefillFind": false
+}
